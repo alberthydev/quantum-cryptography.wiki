@@ -1,3 +1,4 @@
-## 2027
-### Hygor Albert Fernandes Marques
-#### Instituto Federal Catarinense - Campus Videira
+---
+> **Status:** 🚧 Em desenvolvimento
+> **Orientador:** Prof. Angelita Rettore de Araújo Zanella (angelita.zanella@ifc.edu.br)
+> **Links rápidos:** 🚧 Em desenvolvimento
